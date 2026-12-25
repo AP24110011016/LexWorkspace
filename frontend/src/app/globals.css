@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { @apply bg-ink-50 text-ink-900; }
+body { font-feature-settings: "cv11", "ss01"; }
+
+.btn { @apply inline-flex items-center justify-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50; }
+.btn-primary { @apply border-brand-600 bg-brand-600 text-white hover:bg-brand-700; }
+.btn-secondary { @apply border-ink-200 bg-white text-ink-800 hover:bg-ink-50; }
+.btn-danger { @apply border-red-600 bg-red-600 text-white hover:bg-red-700; }
+.btn-ghost { @apply border-transparent bg-transparent text-ink-700 hover:bg-ink-100; }
+.btn-sm { @apply px-2 py-1 text-xs; }
+.input { @apply w-full rounded-md border border-ink-200 bg-white px-3 py-1.5 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100; }
+.label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-ink-500; }
+.card { @apply rounded-lg border border-ink-200 bg-white shadow-sm; }
+.tab { @apply border-b-2 border-transparent px-3 py-2 text-sm font-medium text-ink-500 hover:text-ink-800; }
+.tab-active { @apply border-brand-600 text-brand-700; }
+.tabbar { @apply flex gap-1 overflow-x-auto whitespace-nowrap border-b border-ink-200; }
+
+/* Responsive safety: grid children may shrink (otherwise long text/tables force sideways scrolling),
+   and wide tables scroll inside their card on narrow screens instead of widening the page. */
+.grid > * { min-width: 0; }
+@media (max-width: 767px) {
+  .card table { display: block; overflow-x: auto; max-width: 100%; }
+  .lex-editor .ProseMirror { padding-left: 1rem; padding-right: 1rem; }
+}
+
+/* ---------- editor ---------- */
+.lex-editor .ProseMirror { @apply min-h-[60vh] px-10 py-8 outline-none leading-7 text-[15px]; font-family: Georgia, "Times New Roman", "Nirmala UI", "Noto Serif Devanagari", serif; }
+.lex-editor .ProseMirror h1 { @apply mb-3 mt-2 text-2xl font-bold; font-family: inherit; }
+.lex-editor .ProseMirror h2 { @apply mb-2 mt-5 text-lg font-bold; }
+.lex-editor .ProseMirror h3 { @apply mb-2 mt-4 text-base font-bold; }
+.lex-editor .ProseMirror p { @apply my-2; }
+.lex-editor .ProseMirror ul { @apply my-2 list-disc pl-7; }
+.lex-editor .ProseMirror ol { @apply my-2 list-decimal pl-7; }
+.lex-editor .ProseMirror table { @apply my-3 w-full border-collapse; }
+.lex-editor .ProseMirror td, .lex-editor .ProseMirror th { @apply border border-ink-300 px-2 py-1 align-top; }
+.lex-editor .ProseMirror [data-block-id] { position: relative; border-radius: 3px; transition: background .2s; }
+.lex-editor .ProseMirror [data-block-id].lex-focus-block { background: #fef9c3; }
+.lex-editor.readonly .ProseMirror { @apply bg-ink-50/40; }
+
+/* collaboration carets (Tiptap CollaborationCursor) */
+.collaboration-cursor__caret { position: relative; margin-left: -1px; margin-right: -1px; border-left: 1px solid; border-right: 1px solid; word-break: normal; pointer-events: none; }
+.collaboration-cursor__label { position: absolute; top: -1.35em; left: -1px; font-size: 11px; font-style: normal; font-weight: 600; line-height: normal; user-select: none; color: #fff; padding: 1px 5px; border-radius: 3px 3px 3px 0; white-space: nowrap; font-family: Inter, system-ui, sans-serif; }
+
+.diff-ins { @apply rounded bg-green-100 text-green-900; }
+.diff-del { @apply rounded bg-red-100 text-red-800 line-through; }

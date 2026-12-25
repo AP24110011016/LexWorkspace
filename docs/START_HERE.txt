@@ -1,0 +1,25 @@
+WORKSPACE DEVELOPER ASSIGNMENT
+
+Start: 18 December 2026
+Deadline: 23 December 2026, 11:00 AM IST
+Submission form: https://docs.google.com/forms/d/e/1FAIpQLSdp-N51H3vVmPQ3J0nXVddPokwL_KmmKzcBMp57Bz9iShs_SQ/viewform
+
+All five tasks are required in one working local prototype using the supplied cases and documents. Production readiness is not expected. Prioritize permissions, saved work, review and merge correctness, and clear design choices over visual polish. State unfinished features and limitations in your README.
+
+1. Read the assignment overview, case/team details and five tasks in the PDF. Think through the brainstorming questions as you build and test.
+2. Open sample_data/README.md for document names, exact filenames, starting users and AI cases. The legal files are in sample_data/sources/.
+3. Choose suitable technologies and make the code runnable locally using your README. Include local test logins and a seed/reset command or repeatable setup procedure for each scenario.
+4. Record a short 3–4 minute video showing the app and explaining the main choices.
+5. Handwrite brief answers to the ten questions in the PDF and scan them into one PDF.
+6. Upload the code ZIP and scanned PDF to Google Drive or another file host. Submit their links and the video link through the submission form by the deadline above.
+
+FORM DETAILS
+Required fields: full name, the email used for your internship application, the code-ZIP download link, video link, scanned-answers PDF link, and the declaration.
+Optional fields: GitHub repository, up to two paid/unpaid internship proof links, and brief internship/contribution details. Leave the internship fields blank if not applicable.
+Ensure reviewers can open the submission links without requesting access.
+
+Individual | Local prototype | Five required tasks
+AI tools and libraries are allowed. Prepared replies simulate AI output only. Permission checks, version checks, request states, conflict handling and accept/reject logic must work in your app. Do not hardcode these behaviours for the supplied examples. Include a demo mode with prepared AI replies; no model download or API keys should be needed for this mode. A real model or AI API is optional.
+To keep the assessment fair, individual technical guidance and solution hints will not be provided. Make reasonable assumptions and note them in your README. You may report problems opening files or using the submission form. Complete the assignment to the best of your ability.
+
+Shortlisted candidates will demonstrate and discuss the app during an interview.

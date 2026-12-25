@@ -1,0 +1,15 @@
+# PostgreSQL for LexWorkspace (app and test databases). Usage: docker compose up -d
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: lex
+      POSTGRES_PASSWORD: lex
+      POSTGRES_DB: lexworkspace
+    ports:
+      - "5432:5432"
+    volumes:
+      - lexdata:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+volumes:
+  lexdata:

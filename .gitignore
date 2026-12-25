@@ -1,0 +1,15 @@
+.env
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+.venv-windows/
+venv/
+.env.local
+*.tsbuildinfo
+backend/storage/
+backend/.latency.txt
+scripts/.browser-latency.txt
+scripts/e2e-shots/
+*.log

@@ -1,0 +1,20 @@
+# Runtime
+fastapi==0.168.3
+uvicorn==0.54.0
+starlette==1.7.0
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.10
+pydantic==2.13.5
+PyJWT==2.15.0
+argon2-cffi==25.1.0
+cryptography==50.0.1
+python-docx==1.2.0
+pypdf==6.17.0
+pycrdt==0.14.13
+python-multipart==0.0.32
+anyio==4.15.1
+websockets==17.4
+# Tests
+pytest==9.1.1
+httpx==0.29.0
